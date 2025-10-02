@@ -1,0 +1,12 @@
+# Ignorar arquivos e pastas gerados pelo Python
+__pycache__/
+*.pyc
+
+# Ignorar a pasta de configuração do Visual Studio Code
+.vscode/
+
+# Ignorar arquivos de dados que não devem ser versionados
+data/
+
+# Ignorar o ambiente virtual, se houver
+venv/
